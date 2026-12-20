@@ -1,11 +1,17 @@
 <div align="center">
 
 <h1 align="center">
-  From Prompting to <span style="color:#f2b36d;"><i>Compo</i></span>sing:<br>A Spatial Canvas Interface for Poster Generation
+  <!-- From Prompting to <span style="color:#f2b36d;"><i>Compo</i></span>sing:<br>A Spatial Canvas Interface for Poster Generation -->
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg">
+      <img src="assets/title-light.svg" alt="From Prompting to Composing: A Spatial Canvas Interface for Poster Generation" width="100%">
+    </picture>
+  </p>
 </h1>
 
 <h3 align="center">
-  arXiv 2610.12230
+  ICLR 2027
 </h3>
 
 <p align="center" style="font-size: 1.1em; color: #555;">
